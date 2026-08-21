@@ -10,7 +10,8 @@
 
 ### 🚀 About Me
 
-B.Sc. IT graduate and Full-Stack Developer passionate about building modern, scalable web applications. 🚀
+Hi! My name is Bhavik Pathak 
+I'm B.Sc. IT graduate and Full-Stack Developer passionate about building modern, scalable web applications. 🚀
 
 👯 &nbsp;I'm looking to collaborate on **Open-source projects, full-stack applications, and innovative web development projects.**  
 🤔 &nbsp;I'm looking for help with **Building scalable backend architectures and improving my system design skills.**  
